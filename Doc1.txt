@@ -1,0 +1,30 @@
+Hadoop is used for processing big data.
+MapReduce allows distributed computation.
+Data engineers prepare data pipelines.
+Python can be used with Hadoop for ETL tasks.
+Analytics helps businesses understand trends.
+Spark provides faster computation than Hadoop.
+Data scientists analyze datasets efficiently.
+Machine learning requires clean data.
+Cloud computing provides scalable storage.
+Kafka is used for data streaming.
+Hadoop HDFS stores large files across nodes.
+Python notebooks are useful for exploration.
+ETL processes clean and organize data.
+Visualization tools help understand results.
+AI models improve business insights.
+Big data requires parallel processing.
+Spark SQL is used for querying data.
+Real-time analytics helps in decision-making.
+Data preprocessing improves model accuracy.
+Scikit-learn is used for ML in Python.
+Hadoop supports batch processing jobs.
+Spark Streaming handles live data.
+Data lakes store raw unstructured data.
+Cloud platforms include AWS, Azure, GCP.
+Data warehouses store structured data.
+Machine learning models predict outcomes.
+Python libraries simplify data tasks.
+MapReduce jobs aggregate large datasets.
+Analytics dashboards display KPIs.
+Data security is essential for compliance.

@@ -1,0 +1,198 @@
+accelerates	Doc2.txt
+accuracy	Doc1.txt
+across	Doc3.txt, Doc2.txt, Doc1.txt
+aggregate	Doc1.txt
+ai	Doc3.txt, Doc2.txt, Doc1.txt
+algorithms	Doc3.txt, Doc2.txt
+allows	Doc3.txt, Doc1.txt
+among	Doc2.txt
+analysis	Doc2.txt
+analytics	Doc3.txt, Doc2.txt, Doc1.txt
+analyze	Doc1.txt
+and	Doc3.txt, Doc2.txt, Doc1.txt
+applications	Doc2.txt
+are	Doc3.txt, Doc2.txt, Doc1.txt
+automate	Doc3.txt, Doc2.txt
+aws	Doc1.txt
+azure	Doc1.txt
+batch	Doc1.txt
+be	Doc1.txt
+big	Doc3.txt, Doc2.txt, Doc1.txt
+business	Doc3.txt, Doc1.txt
+businesses	Doc1.txt
+can	Doc3.txt, Doc1.txt
+clean	Doc1.txt
+cleaning	Doc2.txt
+cloud	Doc3.txt, Doc2.txt, Doc1.txt
+compliance	Doc3.txt, Doc2.txt, Doc1.txt
+computation	Doc2.txt, Doc1.txt
+compute	Doc3.txt
+computer	Doc2.txt
+computing	Doc3.txt, Doc2.txt, Doc1.txt
+continuous	Doc3.txt
+dashboards	Doc3.txt, Doc2.txt, Doc1.txt
+data	Doc3.txt, Doc2.txt, Doc1.txt
+datasets	Doc3.txt, Doc2.txt, Doc1.txt
+decision	Doc2.txt, Doc1.txt
+decisions	Doc3.txt
+demand	Doc2.txt
+design	Doc3.txt
+development	Doc2.txt
+display	Doc1.txt
+distributed	Doc2.txt, Doc1.txt
+distributes	Doc3.txt, Doc2.txt
+efficiently	Doc3.txt, Doc2.txt, Doc1.txt
+enables	Doc3.txt, Doc2.txt
+engineering	Doc2.txt
+engineers	Doc3.txt, Doc2.txt, Doc1.txt
+ensures	Doc3.txt, Doc2.txt
+essential	Doc2.txt, Doc1.txt
+etl	Doc3.txt, Doc2.txt, Doc1.txt
+evolving	Doc3.txt
+executes	Doc2.txt
+exploration	Doc1.txt
+faster	Doc1.txt
+fault	Doc2.txt
+feature	Doc2.txt
+files	Doc1.txt
+flexible	Doc3.txt
+flow	Doc3.txt
+for	Doc3.txt, Doc2.txt, Doc1.txt
+formats	Doc3.txt
+foundation	Doc2.txt
+frameworks	Doc3.txt
+from	Doc3.txt, Doc2.txt
+gcp	Doc1.txt
+governance	Doc3.txt, Doc2.txt
+hadoop	Doc3.txt, Doc2.txt, Doc1.txt
+handles	Doc3.txt, Doc1.txt
+hdfs	Doc3.txt, Doc2.txt, Doc1.txt
+help	Doc1.txt
+helps	Doc3.txt, Doc2.txt, Doc1.txt
+hidden	Doc2.txt
+improve	Doc3.txt, Doc1.txt
+improves	Doc2.txt, Doc1.txt
+in	Doc2.txt, Doc1.txt
+include	Doc3.txt, Doc2.txt, Doc1.txt
+inconsistencies	Doc3.txt
+industries	Doc2.txt
+infrastructure	Doc3.txt
+insights	Doc3.txt, Doc2.txt, Doc1.txt
+is	Doc2.txt, Doc1.txt
+jobs	Doc1.txt
+kafka	Doc3.txt, Doc2.txt, Doc1.txt
+kpis	Doc1.txt
+labeled	Doc3.txt
+lakes	Doc3.txt, Doc1.txt
+large	Doc3.txt, Doc2.txt, Doc1.txt
+learn	Doc2.txt, Doc1.txt
+learning	Doc3.txt, Doc2.txt, Doc1.txt
+libraries	Doc3.txt, Doc2.txt, Doc1.txt
+live	Doc1.txt
+machine	Doc3.txt, Doc2.txt, Doc1.txt
+maintenance	Doc3.txt
+making	Doc2.txt, Doc1.txt
+manage	Doc2.txt
+mapreduce	Doc2.txt, Doc1.txt
+messaging	Doc3.txt
+metrics	Doc2.txt
+ml	Doc3.txt, Doc1.txt
+mllib	Doc3.txt, Doc2.txt
+model	Doc2.txt, Doc1.txt
+models	Doc3.txt, Doc2.txt, Doc1.txt
+monitoring	Doc3.txt
+move	Doc2.txt
+nlp	Doc2.txt
+nodes	Doc3.txt, Doc2.txt, Doc1.txt
+notebooks	Doc3.txt, Doc1.txt
+numpy	Doc2.txt
+of	Doc3.txt
+offer	Doc2.txt
+offers	Doc3.txt, Doc2.txt
+on	Doc3.txt, Doc2.txt
+organize	Doc1.txt
+outcomes	Doc3.txt, Doc1.txt
+pandas	Doc2.txt
+parallel	Doc1.txt
+patterns	Doc2.txt
+performance	Doc2.txt
+petabytes	Doc3.txt
+pipelines	Doc3.txt, Doc2.txt, Doc1.txt
+platforms	Doc3.txt, Doc1.txt
+popular	Doc2.txt
+powerbi	Doc3.txt
+predict	Doc3.txt, Doc1.txt
+prepare	Doc1.txt
+preprocessing	Doc3.txt, Doc1.txt
+process	Doc3.txt
+processes	Doc3.txt, Doc1.txt
+processing	Doc2.txt, Doc1.txt
+programming	Doc3.txt
+prototyping	Doc3.txt
+provide	Doc3.txt
+provides	Doc3.txt, Doc2.txt, Doc1.txt
+publish	Doc3.txt
+python	Doc3.txt, Doc2.txt, Doc1.txt
+quality	Doc3.txt, Doc2.txt
+queries	Doc2.txt
+querying	Doc3.txt, Doc1.txt
+rapidly	Doc3.txt
+raw	Doc3.txt, Doc2.txt, Doc1.txt
+real	Doc3.txt, Doc2.txt, Doc1.txt
+reliability	Doc3.txt
+reliably	Doc2.txt
+relies	Doc3.txt
+removes	Doc3.txt
+repetitive	Doc3.txt
+require	Doc3.txt, Doc2.txt
+requires	Doc2.txt, Doc1.txt
+resources	Doc3.txt, Doc2.txt
+results	Doc1.txt
+reveals	Doc2.txt
+scalable	Doc3.txt, Doc1.txt
+scale	Doc2.txt
+science	Doc3.txt
+scientists	Doc2.txt, Doc1.txt
+scikit	Doc1.txt
+scripts	Doc3.txt, Doc2.txt
+security	Doc3.txt, Doc1.txt
+services	Doc2.txt
+simplifies	Doc2.txt
+simplify	Doc3.txt, Doc2.txt, Doc1.txt
+spark	Doc3.txt, Doc2.txt, Doc1.txt
+sql	Doc3.txt, Doc2.txt, Doc1.txt
+statistical	Doc3.txt
+storage	Doc2.txt, Doc1.txt
+store	Doc3.txt, Doc1.txt
+stores	Doc3.txt, Doc1.txt
+streaming	Doc3.txt, Doc2.txt, Doc1.txt
+streams	Doc2.txt
+structured	Doc3.txt, Doc1.txt
+subscribe	Doc3.txt
+support	Doc3.txt
+supports	Doc3.txt, Doc2.txt, Doc1.txt
+systems	Doc3.txt, Doc2.txt
+tableau	Doc3.txt
+tasks	Doc3.txt, Doc2.txt, Doc1.txt
+technologies	Doc3.txt
+than	Doc1.txt
+the	Doc2.txt
+time	Doc3.txt, Doc2.txt, Doc1.txt
+to	Doc3.txt, Doc2.txt
+tolerant	Doc2.txt
+tools	Doc3.txt, Doc2.txt, Doc1.txt
+track	Doc2.txt
+training	Doc2.txt
+transforming	Doc2.txt
+transforms	Doc2.txt
+trends	Doc1.txt
+understand	Doc1.txt
+unstructured	Doc3.txt, Doc1.txt
+used	Doc3.txt, Doc1.txt
+useful	Doc1.txt
+vision	Doc2.txt
+visualization	Doc3.txt, Doc2.txt, Doc1.txt
+warehouses	Doc1.txt
+with	Doc1.txt
+workflows	Doc3.txt, Doc2.txt
+worldwide	Doc2.txt
